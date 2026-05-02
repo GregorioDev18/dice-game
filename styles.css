@@ -1,0 +1,67 @@
+.dice {
+  text-align: center;
+  display: inline-block;
+}
+
+main {
+  margin: auto;
+  text-align: center;
+  justify-items: center;
+}
+
+body {
+  background-color: #393e46;
+}
+
+button {
+  display: block;
+}
+
+h1 {
+  display: block;
+  margin: 30px;
+  font-family: "Lobster", cursive;
+  text-shadow: 5px 0 #232931;
+  font-size: 8rem;
+  color: #4ecca3;
+}
+
+p {
+  font-size: 2rem;
+  color: #4ecca3;
+  font-family: "Indie Flower", cursive;
+}
+
+img {
+  width: 80%;
+}
+
+footer {
+  margin-top: 5%;
+  color: #eeeeee;
+  text-align: center;
+  font-family: "Indie Flower", cursive;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+  cursor: pointer;
+}
+
+a:hover {
+  font-size: 1.05rem;
+}
+
+.btn {
+  background-color: #393e46;
+  border: none;
+  cursor: pointer;
+  width: auto;
+  height: auto;
+}
+
+.btn:hover h1 {
+  font-size: 8.1rem;
+  color: #30eeaf;
+}
