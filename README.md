@@ -1,1 +1,4 @@
 # dice-game
+This project is a simple and interactive web application built with HTML, CSS, and JavaScript that simulates a two-player dice game. By clicking a button, the application generates random numbers for each player, updates the dice images dynamically, and displays the winner instantly on the screen. It demonstrates fundamental concepts such as DOM manipulation, event handling, and random number generation in a browser environment.
+
+Este projeto é uma aplicação web simples e interativa desenvolvida com HTML, CSS e JavaScript que simula um jogo de dados entre dois jogadores. Ao clicar em um botão, a aplicação gera números aleatórios para cada jogador, atualiza dinamicamente as imagens dos dados e exibe o vencedor instantaneamente na tela. O projeto demonstra conceitos fundamentais como manipulação do DOM, tratamento de eventos e geração de números aleatórios no ambiente do navegador.
